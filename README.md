@@ -52,7 +52,7 @@ The same `--db-url` works with `supabase db query -f file.sql` for one-off SQL.
 
 **Option B — SQL Editor (no CLI access needed):**
 
-Open the [SQL Editor](https://supabase.com/dashboard/project/jgxumvzginmhckeurxiy/sql/new),
+Open the [SQL Editor](https://sadeeqkhan123.github.io),
 paste the contents of `supabase/schema.sql`, and run it once. That file is just the
 migrations concatenated in order.
 
@@ -224,7 +224,7 @@ pnpm db:types    # regenerate lib/supabase/types.ts from the live schema
 2. Add `NEXT_PUBLIC_SUPABASE_URL`, `NEXT_PUBLIC_SUPABASE_ANON_KEY`, and
    `NEXT_PUBLIC_SITE_URL` (your production URL) as environment variables.
 3. In Supabase → Authentication → URL Configuration, set the Site URL to your Vercel
-   domain and add `https://your-domain.vercel.app/**` to the redirect allow-list.
+   domain and add `https://sadeeqkhan123.github.io**` to the redirect allow-list.
 
 `app/api/scraper/run` declares `maxDuration = 300`, which needs a Vercel plan that
 allows long function timeouts. For longer scrapes, move the runner to a queue or cron
